@@ -1,0 +1,39 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# Enterprise Educational Content Tagging & Recommendation Engine
+# requirements.txt
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ── FastAPI Backend ────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9       # Required for UploadFile support in FastAPI
+
+# ── Database & ORM ────────────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+aiosqlite==0.20.0             # Async SQLite driver (optional, used for testing)
+
+# ── Pydantic ──────────────────────────────────────────────────────────────────
+pydantic==2.7.1
+
+# ── NLP & Machine Learning ────────────────────────────────────────────────────
+sentence-transformers==2.7.0  # all-MiniLM-L6-v2 embedding model
+transformers==4.41.2          # Hugging Face pipelines (zero-shot classification)
+torch==2.3.0                  # PyTorch CPU — change to torch[cuda] for GPU
+keybert==0.8.4                # KeyBERT keyphrase extraction
+
+# ── FAISS (Vector Search) ─────────────────────────────────────────────────────
+faiss-cpu==1.8.0              # CPU FAISS — use faiss-gpu for NVIDIA GPU
+
+# ── Data Processing ───────────────────────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+aiofiles==23.2.1
+
+# ── Streamlit Frontend ────────────────────────────────────────────────────────
+streamlit==1.35.0
+plotly==5.22.0
+protobuf==3.20.3
+requests==2.32.2
